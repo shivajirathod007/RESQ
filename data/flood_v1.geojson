@@ -1,0 +1,73 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Bellandur Lake Overflow",
+                "risk_level": "HIGH"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.660,
+                            12.935
+                        ],
+                        [
+                            77.670,
+                            12.935
+                        ],
+                        [
+                            77.670,
+                            12.925
+                        ],
+                        [
+                            77.660,
+                            12.925
+                        ],
+                        [
+                            77.660,
+                            12.935
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Koramangala Valley",
+                "risk_level": "MEDIUM"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.620,
+                            12.930
+                        ],
+                        [
+                            77.630,
+                            12.930
+                        ],
+                        [
+                            77.630,
+                            12.920
+                        ],
+                        [
+                            77.620,
+                            12.920
+                        ],
+                        [
+                            77.620,
+                            12.930
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

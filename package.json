@@ -1,0 +1,20 @@
+{
+  "name": "resq-graph-monorepo",
+  "version": "1.0.0",
+  "description": "ResQ-Graph: Reliability-Based Flood-Aware Routing System",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "workspaces": [
+    "apps/*"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "@turf/turf": "^7.3.1",
+    "axios": "^1.13.2"
+  }
+}

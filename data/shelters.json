@@ -1,0 +1,47 @@
+[
+    {
+        "name": "IIIT Bangalore",
+        "location": {
+            "lat": 12.8446,
+            "lng": 77.6631
+        },
+        "capacity": 500,
+        "open": true
+    },
+    {
+        "name": "Koramangala Indoor Stadium",
+        "location": {
+            "lat": 12.9352,
+            "lng": 77.6245
+        },
+        "capacity": 1000,
+        "open": true
+    },
+    {
+        "name": "Narayana Hrudayalaya",
+        "location": {
+            "lat": 12.8130,
+            "lng": 77.6920
+        },
+        "capacity": 200,
+        "open": true
+    },
+    {
+        "name": "Indiranagar High School",
+        "location": {
+            "lat": 12.9784,
+            "lng": 77.6408
+        },
+        "capacity": 300,
+        "open": true
+    },
+    {
+        "name": "PES University",
+        "location": {
+            "lat": 12.9344,
+            "lng": 77.5346
+        },
+        "capacity": 800,
+        "open": true
+    }
+]
